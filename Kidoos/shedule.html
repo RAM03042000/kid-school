@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kidoos School - Class Schedule</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f9f9f9; }
+    .navbar-brand img { height: 50px; }
+    .schedule-table { margin: 40px 0; }
+    .schedule-table th, .schedule-table td { text-align: center; vertical-align: middle; }
+    .schedule-table thead { background-color: #ffdee9; }
+    .schedule-table tbody tr:nth-child(even) { background-color: #f9f9f9; }
+    .schedule-table tbody tr:nth-child(odd) { background-color: #fff; }
+    .footer { background: #f0f8ff; padding: 30px 0; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="https://via.placeholder.com/120x50.png?text=Kidoos" alt="Logo">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="classes.html">Classes</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Schedule</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blogs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Header -->
+<header class="text-center py-5 bg-light shadow-sm">
+  <h2 class="fw-bold">Weekly Class Schedule</h2>
+  <p class="text-muted">Check out our fun-filled weekly schedule for kids!</p>
+</header>
+
+<!-- Class Schedule Table -->
+<div class="container schedule-table">
+  <div class="table-responsive">
+    <table class="table table-bordered table-hover align-middle">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>09:00 - 10:00</td>
+          <td>Art & Color</td>
+          <td>Abacus</td>
+          <td>Painting</td>
+          <td>Vedic Maths</td>
+          <td>Public Speaking</td>
+        </tr>
+        <tr>
+          <td>10:00 - 11:00</td>
+          <td>Reading</td>
+          <td>Communication</td>
+          <td>Art & Crafts</td>
+          <td>Fun Activities</td>
+          <td>Abacus</td>
+        </tr>
+        <tr>
+          <td>11:00 - 12:00</td>
+          <td>Public Speaking</td>
+          <td>Painting</td>
+          <td>Reading</td>
+          <td>Vedic Maths</td>
+          <td>Art & Crafts</td>
+        </tr>
+        <tr>
+          <td>12:00 - 01:00</td>
+          <td colspan="5" class="text-center bg-light fw-bold">Lunch Break</td>
+        </tr>
+        <tr>
+          <td>01:00 - 02:00</td>
+          <td>Communication</td>
+          <td>Fun Activities</td>
+          <td>Art & Color</td>
+          <td>Public Speaking</td>
+          <td>Reading</td>
+        </tr>
+        <tr>
+          <td>02:00 - 03:00</td>
+          <td>Vedic Maths</td>
+          <td>Art & Crafts</td>
+          <td>Communication</td>
+          <td>Abacus</td>
+          <td>Fun Activities</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer mt-5">
+  <div class="container">
+    <div class="row">
+      
+      <div class="col-md-4">
+        <h5>About Kidoos</h5>
+        <p>We provide fun and engaging learning for kids through creative classes and activities.</p>
+        <p><strong>Contact:</strong> +974 655566665, Doha, Qatar</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Recent Blog Posts</h5>
+        <p><strong>April 8, 2025:</strong> Fun ways to learn at school.</p>
+        <p><strong>April 5, 2025:</strong> Why kids love art & craft.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Sign Up for Open Day</h5>
+        <input type="email" class="form-control mb-2" placeholder="Enter your email">
+        <button class="btn btn-primary w-100">Subscribe</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

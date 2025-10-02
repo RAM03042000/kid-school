@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kidioz School — Contact Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fff8f0;
+      --card:#ffffff;
+      --accent:#ffb703;
+      --accent-2:#219ebc;
+      --muted:#6b6b6b;
+      --radius:16px;
+      --shadow: 0 8px 30px rgba(34,34,34,0.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,#fef6ec 0%, #fff 100%); color:#111}
+    .container{max-width:1100px;margin:36px auto;padding:20px}
+
+    header{display:flex;align-items:center;gap:16px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:68px;height:68px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#ff7b54);display:grid;place-items:center;color:#fff;font-weight:700;font-family:'Baloo 2',cursive;font-size:28px;box-shadow:var(--shadow)}
+    h1{font-family:'Baloo 2',cursive;margin:0;font-size:28px}
+    p.lead{margin:6px 0 18px;color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:1fr 420px;gap:28px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr;padding:0}.logo .mark{width:56px;height:56px;font-size:24px}}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+
+    form .row{display:flex;gap:12px}
+    form .row .col{flex:1}
+    label{display:block;font-size:13px;margin-bottom:6px;color:#333;font-weight:600}
+    input[type=text],input[type=email],input[type=tel],select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #ececec;background:#fcfcfc;font-size:15px}
+    textarea{min-height:120px;resize:vertical}
+    .small{font-size:13px;color:var(--muted)}
+
+    .contact-info{display:flex;flex-direction:column;gap:12px}
+    .info-item{display:flex;gap:12px;align-items:flex-start}
+    .info-item svg{flex:0 0 36px;border-radius:10px;padding:8px;background:#fff3e0}
+
+    .map{border-radius:12px;overflow:hidden;height:200px;background:#e9eef1;display:grid;place-items:center;color:var(--muted)}
+
+    .btn{display:inline-block;padding:12px 18px;border-radius:12px;border:none;background:linear-gradient(90deg,var(--accent-2),#006d77);color:#fff;font-weight:700;cursor:pointer}
+    .btn.secondary{background:transparent;color:var(--accent-2);border:2px solid rgba(33,158,188,0.12)}
+
+    .footer-note{font-size:13px;color:var(--muted);margin-top:12px}
+
+    .illustration{display:grid;place-items:center;padding:10px}
+
+    .success{display:none;padding:14px;border-radius:12px;background:#eafaf7;color:#046a4b;margin-bottom:12px}
+    .error{display:none;padding:12px;border-radius:12px;background:#fff1f2;color:#8b1720;margin-bottom:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">KS</div>
+        <div>
+          <h1>Kidioz School</h1>
+          <p class="lead">Warm, safe and playful learning for little explorers.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <div class="success" id="success">Thanks! Your message was sent. We'll contact you within 2 business days.</div>
+        <div class="error" id="error">Please fix the errors in the form.</div>
+
+        <h2 style="margin-top:0;font-size:20px">Contact Us</h2>
+        <p class="small">Have questions about admissions, classes or visiting? Drop us a message — we love meeting families.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="row" style="margin-top:12px">
+            <div class="col">
+              <label for="parentName">Parent / Guardian Name</label>
+              <input id="parentName" name="parentName" type="text" required placeholder="e.g., Priya Sharma">
+            </div>
+            <div class="col">
+              <label for="childName">Child's Name</label>
+              <input id="childName" name="childName" type="text" placeholder="e.g., Aarav">
+            </div>
+          </div>
+
+          <div class="row" style="margin-top:12px">
+            <div class="col">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="you@example.com">
+            </div>
+            <div class="col">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" placeholder="10-digit mobile number">
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <label for="age">Child's Age</label>
+            <select id="age" name="age">
+              <option value="">Select age</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+            </select>
+          </div>
+
+          <div style="margin-top:12px">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us what you'd like to know"></textarea>
+          </div>
+
+          <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+            <input id="contactBy" name="contactBy" type="checkbox">
+            <label for="contactBy" class="small">I agree to receive communications about admissions and events.</label>
+          </div>
+
+          <div style="margin-top:16px;display:flex;gap:12px;align-items:center">
+            <button class="btn" type="submit">Send Message</button>
+            <button class="btn secondary" type="button" onclick="document.getElementById('contactForm').reset()">Reset</button>
+          </div>
+
+          <p class="footer-note">By submitting, you agree to our privacy policy. We never share personal data without permission.</p>
+        </form>
+      </section>
+
+      <aside style="display:flex;flex-direction:column;gap:18px">
+        <div class="card contact-info">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <h3 style="margin:0;font-size:16px">Visit or call</h3>
+            <div class="small">Mon–Fri · 9:00–17:00</div>
+          </div>
+
+          <div class="info-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="#e76f51" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div>
+              <div style="font-weight:700">Kidioz School</div>
+              <div class="small">23 Happy Lane, Green Park, Chennai</div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 16.92V19a
